@@ -1,4 +1,5 @@
 # Enterprise Playwright Automation Framework
+[![Playwright CI Pipeline](https://github.com/divyadpai/playwright-typescript-enterprise-framework/actions/workflows/playwright.yml/badge.svg)](https://github.com/divyadpai/playwright-typescript-enterprise-framework/actions/workflows/playwright.yml)
 
 An enterprise-style test automation framework built using
 Playwright, TypeScript, Page Object Model, and custom fixtures.
