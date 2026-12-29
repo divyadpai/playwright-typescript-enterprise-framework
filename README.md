@@ -131,16 +131,10 @@ Open Allure report:
 npm run test:allure:open
 ```
 
-## CI/CD
+## CI/CD Validation
 
-GitHub Actions integration is planned.
-
-The pipeline will support:
-
-- Pull request validation
-- Automated test execution
-- Scheduled regression testing
-- Test report artifacts
+This project uses GitHub Actions to execute automated
+Playwright tests on pull requests and pushes to main.
 
 ## Future Enhancements
 
